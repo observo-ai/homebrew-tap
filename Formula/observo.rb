@@ -5,21 +5,21 @@
 class Observo < Formula
   desc "CLI for pushing CI test runs, coverage, and live status to Observo"
   homepage "https://github.com/observo-ai/observo-cli"
-  version "0.12.2"
+  version "0.13.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/observo-ai/observo-cli/releases/download/v0.12.2/observo_0.12.2_darwin_amd64.tar.gz"
-      sha256 "527be0603c9a446b755060607860f53bc47f41b1e78a04438c3124fd4e83fa85"
+      url "https://github.com/observo-ai/observo-cli/releases/download/v0.13.0/observo_0.13.0_darwin_amd64.tar.gz"
+      sha256 "dc637a513f07b52bd6ea03c442de329e1d9d88f32cec2440c65bde1d8297ddff"
 
       define_method(:install) do
         bin.install "observo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/observo-ai/observo-cli/releases/download/v0.12.2/observo_0.12.2_darwin_arm64.tar.gz"
-      sha256 "03363b409801f0578f77506893171fafd9eda20558c6f7a23473ee33bd57ae88"
+      url "https://github.com/observo-ai/observo-cli/releases/download/v0.13.0/observo_0.13.0_darwin_arm64.tar.gz"
+      sha256 "4794e38321fd06b949044d675f9c7a1f5116e8aee5130c6de4d32d736d7b29d7"
 
       define_method(:install) do
         bin.install "observo"
@@ -29,15 +29,15 @@ class Observo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/observo-ai/observo-cli/releases/download/v0.12.2/observo_0.12.2_linux_amd64.tar.gz"
-      sha256 "44e31f0b98d1cccef83dfe4b11c6797ebb9a1840c3360750a019fd5bacf8afba"
+      url "https://github.com/observo-ai/observo-cli/releases/download/v0.13.0/observo_0.13.0_linux_amd64.tar.gz"
+      sha256 "5fa14ed9fa6a3c83c9cda73483c9ca584c32ca2d89dc104a9b09a1ab995d90cb"
       define_method(:install) do
         bin.install "observo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/observo-ai/observo-cli/releases/download/v0.12.2/observo_0.12.2_linux_arm64.tar.gz"
-      sha256 "57257c9807aca3e38f679d30cf21740717b51996dbf4f4f322516a908770d520"
+      url "https://github.com/observo-ai/observo-cli/releases/download/v0.13.0/observo_0.13.0_linux_arm64.tar.gz"
+      sha256 "97c5bb6ba3171b3a9adf93c027684690f83f3edc601134c5055b2ec055a1ba67"
       define_method(:install) do
         bin.install "observo"
       end
